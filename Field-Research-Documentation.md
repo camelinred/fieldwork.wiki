@@ -1,1 +1,1 @@
-We will publish here our road map for several projects planned for the near future.
+Here we will publish our **road map** for projects planned for the near future.
