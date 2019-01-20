@@ -1,2 +1,1 @@
-Twitter: @redcamel14   
-IRC: webchat.ircnet.net/#fieldwork
+_dtc desertside training_
